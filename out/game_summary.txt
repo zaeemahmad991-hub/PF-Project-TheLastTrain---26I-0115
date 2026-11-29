@@ -1,0 +1,30 @@
+===========================================
+ THE LAST TRAIN - GAME SUMMARY
+===========================================
+Outcome          : DEFEAT
+Final Score      : 210 / 520
+Energy Remaining : 57 / 100
+Time Remaining   : 21 / 100
+-------------------------------------------
+ OBJECTIVES
+-------------------------------------------
+ [X] Master Key collected
+ [ ] Clue digit 4 found
+ [ ] Clue digit 2 found
+ [ ] Clue digit 7 found
+ [ ] Cabinet unlocked with code 427
+ [ ] Train Key acquired
+ [ ] Fuse collected
+ [ ] Fuse installed at Control Panel
+ [ ] Lift Pass collected
+ [ ] Lift 2 restored
+ [X] Passenger rescued
+ [X] Cat Carrier collected
+ [X] Cat secured
+ [ ] Train prepared and boarded
+-------------------------------------------
+ SESSION AUDIT
+-------------------------------------------
+Objectives completed : 4 / 14
+Result               : Player quit before finishing.
+===========================================

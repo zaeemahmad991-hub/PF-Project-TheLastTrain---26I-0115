@@ -1,0 +1,405 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+1. New game
+2. Load saved game
+Choice: Choose start floor (1-5) and room (1-4), e.g. 4 2: 
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[>F1-R1<]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R1 (Entrance Lobby)
+Energy   : [####################] 100/100
+Time     : [##########..........] 50/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R1 - Entrance Lobby
+Nothing here.
+Type help for the list of commands.
+> 
+That item is not here.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[>F1-R1<]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R1 (Entrance Lobby)
+Energy   : [####################] 100/100
+Time     : [##########..........] 50/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R1 - Entrance Lobby
+Nothing here.
+> 
+Rooms are not directly connected!
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[>F1-R1<]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R1 (Entrance Lobby)
+Energy   : [####################] 100/100
+Time     : [##########..........] 50/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R1 - Entrance Lobby
+Nothing here.
+> 
+Moved to F1-R2.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+That item is not here.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+You don't have that item in your inventory.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+There is no cabinet here.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+No such Room!
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+Unknown command. Type help.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+Collect what? e.g. collect <
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[>F1-R2<][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R2 (Reception)
+Energy   : [###################.] 97/100
+Time     : [#########...........] 48/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R2 - Reception
+  [<] Master Key
+> 
+Moved to F1-R1.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[>F1-R1<]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F1-R1 (Entrance Lobby)
+Energy   : [##################..] 94/100
+Time     : [#########...........] 46/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F1-R1 - Entrance Lobby
+Nothing here.
+> 
+Moved to F2-R1.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[ F3-R1 ]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[>F2-R1<]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F2-R1 (Lounge)
+Energy   : [##################..] 92/100
+Time     : [#########...........] 45/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F2-R1 - Lounge
+Nothing here.
+> 
+Moved to F3-R1.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[>F3-R1<]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F3-R1 (Stairwell Annex)
+Energy   : [##################..] 90/100
+Time     : [########............] 44/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F3-R1 - Stairwell Annex
+Nothing here.
+> 
+The door is locked. You need the Master Key to unlock it.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[>F3-R1<]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F3-R1 (Stairwell Annex)
+Energy   : [##################..] 90/100
+Time     : [########............] 44/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F3-R1 - Stairwell Annex
+Nothing here.
+> 
+Rooms are not directly connected!
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[>F3-R1<]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F3-R1 (Stairwell Annex)
+Energy   : [##################..] 90/100
+Time     : [########............] 44/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F3-R1 - Stairwell Annex
+Nothing here.
+> 
+Rooms are not directly connected!
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[>F3-R1<]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F3-R1 (Stairwell Annex)
+Energy   : [##################..] 90/100
+Time     : [########............] 44/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F3-R1 - Stairwell Annex
+Nothing here.
+> 
+You don't have that item in your inventory.
+BUILDING MAP
+
+[ F5-R1 ]--D--[ F5-R2 ]--D--[ F5-R3 ]--W--[ F5-R4 ]   S3 (R1)  L2 (R4)
+[ F4-R1 ]--W--[ F4-R2 ] ### [ F4-R3 ]--D--[ F4-R4 ]   S3 (R1)  L2 (R4)
+[>F3-R1<]--L--[ F3-R2 ]--W--[ F3-R3 ]--D--[ F3-R4 ]   S2 (R1)
+[ F2-R1 ]--D--[ F2-R2 ][L1]-[ F2-R3 ]--D--[ F2-R4 ]   S1 S2 (R1)  L1 (R2/R3)  L2 (R4)
+[ F1-R1 ]--W--[ F1-R2 ][L1]-[ F1-R3 ]--D--[ F1-R4 ]   S1 (R1)  L1 (R2/R3)
+Legend: [>Fx-Rx<] = You, D = Door, W = Window, L = Locked, ### = Wall
+        S1-S3 = Stairs, L1/L2 = Lifts
+===========================================
+ STATUS
+===========================================
+Location : F3-R1 (Stairwell Annex)
+Energy   : [##################..] 90/100
+Time     : [########............] 44/100
+Score    : 0 / 520
+Lift 2 emergency trips : 0
+Inventory: Empty
+Room: F3-R1 - Stairwell Annex
+Nothing here.
+> 
+===========================================
+ MISSION FAILED: You left the building.
+ Final Score : 0 / 520
+ Energy Left : 90
+ Time Left   : 44
+===========================================
+===========================================
+ OBJECTIVES
+===========================================
+ [ ] Collect the Master Key (F1-R2)
+ [ ] Find clue digit 4 (F3-R2)
+ [ ] Find clue digit 2 (F4-R3)
+ [ ] Find clue digit 7 (F5-R1)
+ [ ] Unlock the cabinet with the code (F5-R1)
+ [ ] Get the Train Key (F5-R1)
+ [ ] Collect the Fuse (F3-R2)
+ [ ] Install the Fuse at the Control Panel (F3-R4)
+ [ ] Collect the Lift Pass (F3-R4)
+ [ ] Restore Lift 2
+ [ ] Rescue the passenger (F4-R1)
+ [ ] Collect the Cat Carrier (F5-R3)
+ [ ] Secure the cat (F3-R3)
+ [ ] Prepare and board the train (F5-R2)
+Progress: 0 / 14
+Summary written to out/game_summary.txt

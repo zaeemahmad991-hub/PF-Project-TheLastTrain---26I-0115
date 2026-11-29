@@ -1,0 +1,5 @@
+Determinism check: data/test_win.txt run twice
+diff of screen output:
+  IDENTICAL
+diff of game_summary.txt:
+  IDENTICAL
