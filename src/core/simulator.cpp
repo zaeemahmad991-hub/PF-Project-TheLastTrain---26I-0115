@@ -44,6 +44,15 @@ void printHelp(){
     cout << "  quit                  end the game" << endl;
 }
 
+void drawScreen(int playerFloor, int playerRoom, int energy, int time, int score,
+                char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount, int emergencyTripsLeft,
+                char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
+                int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]){
+    renderAsciiBuilding(playerFloor, playerRoom);
+    renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
+    renderRoomDetails(playerFloor, playerRoom, roomEntities, entityCounts[playerFloor-1][playerRoom-1]);
+}
+
 void runSimulation(int& playerFloor, int& playerRoom,
                    int& energy, int& time, int& score,
                    char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,
@@ -51,12 +60,151 @@ void runSimulation(int& playerFloor, int& playerRoom,
                    char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
                    char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                    int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]) {
+    const char* saveFile = "out/savegame.txt";
+    const char* summaryFile = "out/game_summary.txt";
     char buf[MAX_LINE_LEN];
-    printHeader("THE LAST TRAIN");
-    cout<< "New Game (N) OR Load Game (L)? ";
-    if(!readLine(buf)){
+    bool loaded = false;
+    bool quitGame = false;
+    cout << "1. New game" << endl;
+    cout << "2. Load saved game" << endl;
+    cout << "Choice: ";
+    if (!readLine(buf)){
         return;
     }
+    if (stringEquals(buf, "2")){
+        loaded = loadGameStateFromFile(saveFile, playerFloor, playerRoom, energy, time, score,
+                                       inventory, inventoryCount, objectives, emergencyTripsLeft,
+                                       roomEntities, entityCounts);
+        if (loaded){
+            cout << "Saved game loaded." << endl;
+        } else {
+            cout << "No valid saved game found. Starting a new game." << endl;
+        }
+    }
+    while (!loaded){
+        cout << "Choose start floor (1-5) and room (1-4), e.g. 4 2: ";
+        if (!readLine(buf)){
+            return;
+        }
+        int f = atoi(buf);
+        int r = 0;
+        char* space = strchr(buf, ' ');
+        if (space != nullptr){
+            r = atoi(space + 1);
+        }
+        if (validateStartingRoom(f, r, horizontalConn)){
+            playerFloor = f;
+            playerRoom = r;
+            break;
+        }
+        cout << "Invalid start room. Try again." << endl;
+    }
+    clearScreen();
+    drawScreen(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount,
+               emergencyTripsLeft, roomEntities, entityCounts);
+    cout << "Type help for the list of commands." << endl;
+    while (true){
+        cout << "> ";
+        if (!readLine(buf)){
+            quitGame = true;
+            break;
+        }
+        char* cmd = buf;
+        char* arg = strchr(buf, ' ');
+        if (arg != nullptr){
+            *arg = '\0';
+            arg++;
+            trimWhitespace(arg);
+        } else {
+            arg = buf + strlen(buf);
+        }
+        for (int i = 0; cmd[i] != '\0'; i++){
+            cmd[i] = tolower(cmd[i]);
+        }
+        bool lift2Operational = objectives[OBJ_LIFT2_ACTIVE];
+        int roomCount = entityCounts[playerFloor-1][playerRoom-1];
+        clearScreen();
+        if (stringEquals(cmd, "move")){
+            int tf = atoi(arg);
+            int tr = 0;
+            char* space = strchr(arg, ' ');
+            if (space != nullptr){
+                tr = atoi(space + 1);
+            }
+            handleMoveCommand(tf, tr, playerFloor, playerRoom, energy, time, horizontalConn,
+                              inventory, inventoryCount, emergencyTripsLeft, lift2Operational);
+        } else if (stringEquals(cmd, "inspect")){
+            handleInspectCommand(playerFloor, playerRoom, energy, time, roomEntities,
+                                 roomCount, objectives, score);
+        } else if (stringEquals(cmd, "collect")){
+            if (arg[0] == '\0'){
+                cout << "Collect what? e.g. collect <" << endl;
+            } else {
+                bool ok = handleCollectCommand(arg[0], playerFloor, playerRoom, energy, time, score,
+                                               roomEntities, entityCounts[playerFloor-1][playerRoom-1],
+                                               inventory, inventoryCount, objectives);
+                if (ok && arg[0] == ENT_EMERGENCY_CARD){
+                    emergencyTripsLeft = 3;
+                    cout << "Emergency Access Card: 3 emergency trips on Lift 2." << endl;
+                }
+            }
+        } else if (stringEquals(cmd, "use")){
+            if (arg[0] == '\0'){
+                cout << "Use what? e.g. use %" << endl;
+            } else {
+                handleUseCommand(arg[0], playerFloor, playerRoom, energy, time, score,
+                                 inventory, inventoryCount, objectives);
+            }
+        } else if (stringEquals(cmd, "unlock")){
+            if (handleUnlockCabinetCommand(arg, playerFloor, playerRoom, objectives, score,
+                                           roomEntities, entityCounts[4][0])){
+                applyResourceDelta(energy, time, COST_ITEM_USE_ENERGY, COST_ITEM_USE_TIME);
+            }
+        } else if (stringEquals(cmd, "objectives")){
+            renderObjectivesChecklist(objectives);
+        } else if (stringEquals(cmd, "save")){
+            if (saveGameStateToFile(saveFile, playerFloor, playerRoom, energy, time, score,
+                                    inventory, inventoryCount, objectives, emergencyTripsLeft,
+                                    roomEntities, entityCounts)){
+                cout << "Game saved to " << saveFile << endl;
+            } else {
+                cout << "Could not save. Make sure the out folder exists." << endl;
+            }
+        } else if (stringEquals(cmd, "help")){
+            printHelp();
+        } else if (stringEquals(cmd, "quit")){
+            quitGame = true;
+            break;
+        } else if (cmd[0] != '\0'){
+            cout << "Unknown command. Type help." << endl;
+        }
+        drawScreen(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount,
+                   emergencyTripsLeft, roomEntities, entityCounts);
+        if (checkEndConditions(energy, time, objectives)){
+            break;
+        }
+    }
+    bool victory = objectives[OBJ_MISSION_WON];
+    if (!victory){
+        objectives[OBJ_MISSION_FAILED] = true;
+    }
+    cout << "===========================================" << endl;
+    if (victory){
+        cout << " MISSION COMPLETE! The last train has departed." << endl;
+    } else if (energy <= 0){
+        cout << " MISSION FAILED: You ran out of Energy." << endl;
+    } else if (time <= 0){
+        cout << " MISSION FAILED: You ran out of Time." << endl;
+    } else if (quitGame){
+        cout << " MISSION FAILED: You left the building." << endl;
+    }
+    cout << " Final Score : " << score << " / 520" << endl;
+    cout << " Energy Left : " << energy << endl;
+    cout << " Time Left   : " << time << endl;
+    cout << "===========================================" << endl;
+    renderObjectivesChecklist(objectives);
+    writeGameSummaryReport(summaryFile, score, energy, time, objectives, victory);
+    cout << "Summary written to " << summaryFile << endl;
 }
 
 bool handleMoveCommand(int targetFloor, int targetRoom,
