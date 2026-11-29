@@ -1,0 +1,19 @@
+1
+1 1
+collect <
+move 3 3
+move 1 2
+collect ~
+use *
+unlock 999
+move 9 9
+flyaway
+collect
+move 1 1
+move 2 1
+move 3 1
+move 3 2
+move 3 3
+move 3 4
+use *
+quit

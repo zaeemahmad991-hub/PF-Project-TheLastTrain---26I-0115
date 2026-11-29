@@ -1,0 +1,32 @@
+1
+4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
+move 4 1
+move 4 2
